@@ -6,6 +6,12 @@ All notable changes to Lectern are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Math copied from ChatGPT: `\(…\)` inline and `\[…\]` for display math now render, next
+  to `$…$` and `$$…$$`. Escaped brackets in ordinary text, such as `\[1\]` or
+  `\(optional\)`, stay text.
+
 ## [1.2.1] - 2026-11-19
 
 ### Changed

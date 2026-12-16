@@ -120,7 +120,7 @@ export function blockKind(raw: string): string {
   if (/^(```|~~~)/.test(s)) {
     return "code";
   }
-  if (/^\$\$/.test(s)) {
+  if (/^\$\$/.test(s) || /^\\\[[\s\S]*\\\]\s*$/.test(s)) {
     return "math";
   }
   if (/^>/.test(s)) {

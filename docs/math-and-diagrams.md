@@ -34,6 +34,33 @@ $$
 
 A one-line `$$a^2 + b^2 = c^2$$` inside a paragraph is also shown in display style.
 
+### Math copied from ChatGPT
+
+ChatGPT and some other tools write math with brackets instead of dollar signs. Paste it
+as it is: `\(…\)` is inline math and `\[…\]` is display math.
+
+```markdown
+The roots of \(ax^2 + bx + c = 0\) are:
+
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+```
+
+In Markdown, `\[` and `\(` can also mean a plain bracket. Lectern looks at the text inside
+to decide, so `\[1\]` and `\(optional\)` stay text. If a formula is not recognised, use
+dollar signs. A long `\[…\]` block can contain empty lines if `\[` and `\]` are on their
+own lines.
+
+A formula always needs math marks around it. TeX code with no `\[…\]`, `\(…\)` or `$` is
+shown as normal text.
+
+GitHub does not render these bracket forms. Use dollar signs if the file is also read
+there.
+
+The backslashes must be in the file. If the pasted text has only `[ … ]` or `( … )`, the
+math marks were lost. Use ChatGPT's **Copy** button instead of selecting the text.
+
 ### Dollar signs that aren't math
 
 Lectern uses GitHub's rules, so ordinary prose keeps its dollar signs:

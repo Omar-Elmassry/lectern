@@ -141,6 +141,7 @@ and unfold.
 Write formulas the way GitHub and Obsidian do: `$…$` inline, `$$…$$` on their own lines,
 or a ```` ```math ```` block. They're typeset by KaTeX, right in the flow of your text.
 Prices like "$5 and $10" stay plain text, and `\$` is always a literal dollar.
+Math copied from ChatGPT, written as `\(…\)` and `\[…\]`, works too.
 
 <p align="center">
   <img src="images/screenshots/math.png" alt="Inline math and two display formulas in the Sepia palette">
