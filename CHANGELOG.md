@@ -6,6 +6,8 @@ All notable changes to Lectern are listed here. The format follows
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-16
+
 ### Added
 
 - Math copied from ChatGPT: `\(…\)` inline and `\[…\]` for display math now render, next
@@ -123,7 +125,8 @@ The first release of Lectern: a calm, distraction-free reading view for Markdown
 - Scripts in Markdown never run, links can't trigger VS Code commands, and formulas and
   diagrams can't add links or scripts.
 
-[Unreleased]: https://github.com/Omar-Elmassry/lectern/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/Omar-Elmassry/lectern/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/Omar-Elmassry/lectern/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/Omar-Elmassry/lectern/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/Omar-Elmassry/lectern/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Omar-Elmassry/lectern/compare/v1.0.1...v1.1.0
