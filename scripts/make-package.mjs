@@ -142,7 +142,7 @@ const pkg = {
     "vscode:prepublish": "node esbuild.mjs --production",
     compile: "node esbuild.mjs",
     watch: "node esbuild.mjs --watch",
-    open: "code --extensionDevelopmentPath=. sample",
+    open: "node scripts/open.mjs",
     typecheck: "tsc --noEmit -p .",
     test: "node scripts/test.mjs",
     screenshots: "node esbuild.mjs && node scripts/screenshots.mjs",
